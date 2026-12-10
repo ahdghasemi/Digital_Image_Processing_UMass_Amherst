@@ -17,5 +17,5 @@ The repository will be actively updated to provide additional resources, clarifi
 
 Explore the materials and enjoy a comprehensive learning experience in Digital Image Processing!
 
-Best regards,
+Best,
 Ahmad Ghasemi
