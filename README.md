@@ -15,7 +15,7 @@ This undergraduate course covers foundational concepts in Digital Image Processi
 
 The repository will be actively updated to provide additional resources, clarifications, and optimizations. Your feedback is valuable, so feel free to engage in discussions or raise issues if you have questions or suggestions.
 
-Explore the materials and enjoy a comprehensive learning experience in Digital Image Processing!
+Explore the materials and enjoy a comprehensive learning experience in Digital Image Processing!!
 
 Best,
 Ahmad Ghasemi
